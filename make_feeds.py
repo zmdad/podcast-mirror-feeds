@@ -24,6 +24,8 @@ SHOWS = {
     "mianji": "6388760f22567e8ea6ad070f",        # 面基
     "tanji": "64d8b36380c9ec4c5f22d225",         # 碳基生物生存指南
     "zhengmian": "61a3847fc9d6793ec50e0e65",     # 正面连接
+    "weijian": "629c8d615592c955700e7f87",       # Orpheus微见
+    "xixifu": "665c17db078f60650296f455",        # 西西弗高速
 }
 
 
