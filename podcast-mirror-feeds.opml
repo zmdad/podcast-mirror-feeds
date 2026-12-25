@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Podcast mirror feeds</title>
+  </head>
+  <body>
+    <outline text="面基" title="面基" type="rss" xmlUrl="https://cdn.jsdelivr.net/gh/zmdad/podcast-mirror-feeds@main/feeds/mianji.xml" htmlUrl="https://www.xiaoyuzhoufm.com/podcast/6388760f22567e8ea6ad070f"/>
+    <outline text="碳基生物生存指南" title="碳基生物生存指南" type="rss" xmlUrl="https://cdn.jsdelivr.net/gh/zmdad/podcast-mirror-feeds@main/feeds/tanji.xml" htmlUrl="https://www.xiaoyuzhoufm.com/podcast/64d8b36380c9ec4c5f22d225"/>
+    <outline text="正面连接" title="正面连接" type="rss" xmlUrl="https://cdn.jsdelivr.net/gh/zmdad/podcast-mirror-feeds@main/feeds/zhengmian.xml" htmlUrl="https://www.xiaoyuzhoufm.com/podcast/61a3847fc9d6793ec50e0e65"/>
+    <outline text="Orpheus微见" title="Orpheus微见" type="rss" xmlUrl="https://cdn.jsdelivr.net/gh/zmdad/podcast-mirror-feeds@main/feeds/weijian.xml" htmlUrl="https://www.xiaoyuzhoufm.com/podcast/629c8d615592c955700e7f87"/>
+    <outline text="西西弗高速" title="西西弗高速" type="rss" xmlUrl="https://cdn.jsdelivr.net/gh/zmdad/podcast-mirror-feeds@main/feeds/xixifu.xml" htmlUrl="https://www.xiaoyuzhoufm.com/podcast/665c17db078f60650296f455"/>
+  </body>
+</opml>
